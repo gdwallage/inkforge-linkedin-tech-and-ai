@@ -27,7 +27,7 @@ status: active
 
 # LinkedIn Tech, EA & AI Dispatches — Series Bible
 
-**Author:** Gary Wallage (`https://www.linkedin.com/in/garywallage/`)  
+**Author:** Gary Wallage (born 1970 · [LinkedIn](https://www.linkedin.com/in/garywallage/) · [GitHub](https://github.com/gdwallage) · [Quattro Technology Ltd](https://www.quattrotech.co.uk/))  
 **Format:** Two complementary LinkedIn formats stored as chapters:
 - **LinkedIn Posts (300–600 words):** Punchy hook → 3–4 concrete insights → practitioner discussion prompt + focused hashtags.
 - **LinkedIn Long-Form Articles (1,000–2,000 words, 3–9 min read):** Executive thesis → real-world failure mode → architectural/AI framework → actionable board/team takeaway.
