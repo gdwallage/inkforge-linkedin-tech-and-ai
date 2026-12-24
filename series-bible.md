@@ -1,5 +1,6 @@
 ---
 series_id: linkedin-tech-and-ai
+series_type: blog
 title: LinkedIn Tech, EA & AI Dispatches
 author: Gary Wallage
 genre: Technology, Enterprise Architecture & AI LinkedIn Series
