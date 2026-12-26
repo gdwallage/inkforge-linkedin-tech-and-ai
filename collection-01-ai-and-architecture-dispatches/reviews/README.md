@@ -1,6 +1,6 @@
 # Reviews & Editorial Scorecard — AI, Architecture & Spiky Profiles — LinkedIn Collection 01
 
-- **Average Reader Score:** **8.0 / 10**
+- **Average Reader Score:** **7.5 / 10**
 - **Total Open Editor Actions:** **0**
 
 ## Reader Reviews & Scores
@@ -9,7 +9,7 @@
 | [Crime Thriller & Suburban Noir Fan](./reader-crime-thriller-suburban-noir-fan.md) | pending | 0 | _Pending_ |
 | [Dark Comedy & Character-Driven Fiction Reader](./reader-dark-comedy-character-driven-fiction-reader.md) | open | 1 | **7.5/10** |
 | [Adult / Dark Romance & Erotica Critic](./reader-adult-dark-romance-erotica-critic.md) | open | 1 | **8.5/10** |
-| [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | pending | 0 | _Pending_ |
+| [UK West Midlands Authenticity Beta Reader](./reader-uk-west-midlands-authenticity-beta-reader.md) | open | 1 | **6.5/10** |
 | [Commercial Fiction Commissioning Editor](./reader-commercial-fiction-commissioning-editor.md) | pending | 0 | _Pending_ |
 
 ## Editor Reports & Action Items
