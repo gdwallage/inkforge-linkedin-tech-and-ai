@@ -13,17 +13,19 @@ chapter_scores:
   02-enterprise-frameworks-without-the-fog: 8.4
   03-why-the-t-shaped-leader-wins-ai: 8.4
   04-inside-the-late-2026-ai-security-crisis: 8.2
+  05-air-gapped-custody-for-regulated-ai: 8.4
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
-updated_at: '2026-12-26T05:26:50.453071+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/04-inside-the-late-2026-ai-security-crisis.md
+- 05-air-gapped-custody-for-regulated-ai
+updated_at: '2026-12-26T05:32:31.101971+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/05-air-gapped-custody-for-regulated-ai.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.3 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **8.3 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -127,3 +129,42 @@ The friction here is between **Educational Content** and **Narrative Dispatch**.
 
 **Score: 8.2/10**
 <!-- /CHAPTER:04-inside-the-late-2026-ai-security-crisis -->
+
+<!-- CHAPTER:05-air-gapped-custody-for-regulated-ai -->
+### Why Regulated Banks Won't Open Their Networks to AI Vendors—And How Air-Gapped Custody Solves It (`05-air-gapped-custody-for-regulated-ai`)
+*Score:* **8.4/10** · *Updated:* 2026-12-26 05:32 UTC
+
+As a Commissioning Editor, I’m looking for the "story" within the technicality. In commercial fiction, we look for the protagonist's struggle; in your professional "narrative," the protagonist is the practitioner trying to bypass the "Bureaucratic Dragon."
+
+Here is my assessment of the piece:
+
+### 1. What hooked me
+The opening line is a classic "In Media Res" hook. You drop the reader directly into the frustration of the "wall." Specifically, the line **"95% of enterprise AI pre-sales dies as slideware"** is the strongest narrative beat in the piece. It’s a "death" of a project—it creates a high-stakes consequence that any professional in the space will immediately feel. It moves the piece from a technical explanation to a "problem/solution" drama.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The transition into the **"Mapped cleanly to TOGAF, ISO/IEC 42001..."** paragraph is where the narrative tension flattens. While necessary for authority, this is the "manual" part of the prose. It feels like a list of credentials rather than a continuation of the story. In a fiction sense, this is where the "character" stops speaking and a "brochure" starts talking. 
+
+To keep the tension, you could weave these certifications into the *action* of the solution (e.g., "It doesn't just bypass security; it speaks their language—mapped directly to...") rather than listing them as a standalone block.
+
+### 3. Character & UK Voice Authenticity
+The voice is "High-Signal Executive." It is polished and authoritative. 
+
+**West Midlands/UK Authenticity Check:** 
+The current draft is very "Global Corporate." To lean into a more authentic British/West Midlands professional "no-nonsense" vibe, you could slightly sharpen the "grit" of the frustration. The West Midlands professional style often leans into a "straight-talking" pragmatism—less "marketing polish," more "let's get the job done." 
+
+*Current:* "...hit the same wall every single time."
+*More "Grit":* "...hit the same brick wall, every single time." (A tiny bit more visceral).
+
+### 4. Specific line/scene suggestions
+*   **The "Wall" Detail:** You mentioned "900+ hardware and software questions." This is a fantastic, specific "prop" in your story. I would lean into that even harder. 
+    *   *Suggestion:* "Their security review queue—a mountain of 900+ questions—is where most dreams of 'innovation' go to die."
+*   **The "Frontier Deployment Engine" Reveal:** Instead of just saying you "originated" it, frame it as a reaction to the frustration. 
+    *   *Revision:* "I grew tired of watching great tech die in the 'slideware' phase. That’s why I built the Frontier Deployment Engine..." (This gives the character a *motivation*—the "Why").
+*   **The Call to Action:** The question at the end is good, but to make it more "human," you could frame it as a shared grievance.
+    *   *Revision:* "Tell me—what’s the longest security review you’ve sat through just to get a 'maybe' on a proof of concept?"
+
+### Summary for the "Author"
+You have a very strong "Problem/Solution" arc. To make it feel less like a "post" and more like a "dispatch" (as per your series bible), ensure the *frustration* of the bank's "No" feels as heavy as the *relief* of your solution.
+
+**Score: 8.4/10**
+<!-- /CHAPTER:05-air-gapped-custody-for-regulated-ai -->
