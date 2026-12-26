@@ -8,7 +8,7 @@ title: Crime Thriller & Suburban Noir Fan — AI, Architecture & Spiky Profiles 
   Collection 01
 book_id: collection-01-ai-and-architecture-dispatches
 status: open
-score: 8.0
+score: 7.9
 chapter_scores:
   03-why-the-t-shaped-leader-wins-ai: 8.7
   04-inside-the-late-2026-ai-security-crisis: 7.8
@@ -16,6 +16,7 @@ chapter_scores:
   06-vibe-coding-vs-intentional-architecture: 7.8
   07-normalising-the-spikes-autism-and-architecture: 8.2
   08-the-human-exception-handler: 7.4
+  09-stopping-a-1-8m-change-overspend: 7.4
 chapters_reviewed:
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
@@ -23,13 +24,14 @@ chapters_reviewed:
 - 06-vibe-coding-vs-intentional-architecture
 - 07-normalising-the-spikes-autism-and-architecture
 - 08-the-human-exception-handler
-updated_at: '2026-12-26T05:44:52.520074+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/08-the-human-exception-handler.md
+- 09-stopping-a-1-8m-change-overspend
+updated_at: '2026-12-26T05:50:25.413188+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/09-stopping-a-1-8m-change-overspend.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.0 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **7.9 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -234,3 +236,38 @@ The piece starts with a powerful, high-concept "noir" premise (the hidden cost o
 
 **Score: 7.4/10**
 <!-- /CHAPTER:08-the-human-exception-handler -->
+
+<!-- CHAPTER:09-stopping-a-1-8m-change-overspend -->
+### Stopping a £1.8M Change Overspend: What Acting as Chief Change Officer Taught Me About Governance (`09-stopping-a-1-8m-change-overspend`)
+*Score:* **7.4/10** · *Updated:* 2026-12-26 05:50 UTC
+
+As a fan of **Crime Thriller and Suburban Noir**, I’m looking for the "gritty" reality—the hidden motives, the systemic rot, and the high-stakes tension of a protagonist navigating a complex, often corrupt, environment. 
+
+In this piece, the "crime" is the £1.8M overspend, and the "noir" element is the "quietly decoupled" contractors—the shadowy figures bleeding a public system dry.
+
+Here is my feedback:
+
+### 1. What Hooked Me
+The **"£1.8M overspend"** is your "body count." In a thriller, you need a clear stake. Starting with a specific, high-value failure immediately establishes the "crime scene." The phrase *"quietly decoupled from measurable delivery"* is excellent—it suggests a conspiracy of inefficiency, which is very much in line with the "Suburban Noir" vibe of hidden systemic issues.
+
+### 2. Where Tension Dipped / Felt "AI-Written"
+The transition from the "crime" (the overspend) to the "solution" (the bullet points) feels like a sudden jump from a thriller novel to a corporate brochure. 
+*   **The "AI" Feel:** The phrase *"Architecture that ignores budgets is just expensive diagramming"* is a very "clean" LinkedIn maxim. It’s a good line, but it lacks the visceral "grit" of a person who just spent three months in the trenches fighting a losing battle. 
+*   **The Pacing:** It moves too fast. You tell me the problem and the solution in 15 seconds. To keep the "Noir" tension, I wanted to feel a bit more of the *friction*—the pushback from the "ivory tower" types or the sheer weight of the mess you inherited.
+
+### 3. Character & UK Voice Authenticity
+*   **The Voice:** Currently, this is "Neutral Corporate British." It’s perfectly professional, but it doesn't yet have that **West Midlands "straight-talker"** edge. 
+*   **The Persona:** You come across as the "Competent Outsider" who sees the truth others are ignoring. To lean into the West Midlands authenticity, you don't need slang (which would be out of place on LinkedIn), but you do need a more **"no-nonsense, get-it-done"** linguistic style. It should feel less like a polished press release and more like a "straight-up" account of a mess that needed cleaning up.
+
+### 4. Specific Line/Scene Suggestions
+*   **The Hook:** Instead of "Architects are often accused...", try something more confrontational. 
+    *   *Suggestion:* "Most architects are happy to build the map, but they don't care if the car runs out of fuel halfway through the journey." (This fits the Noir theme of 'the journey/the cost').
+*   **The "Crime" Scene:** Give the contractors a bit more "villainy." 
+    *   *Suggestion:* Instead of "quietly decoupled," try "contractors who had drifted into a loop of endless 'consultancy' with no actual output to show for it."
+*   **The West Midlands "Edge":** Use more active, punchy verbs. Instead of "Fixing it didn't require...", try "Fixing it wasn't about more meetings. It was about a hard look at the books."
+
+### 5. Summary for the Author
+You have a fantastic "Noir" setup here: a massive financial leak in a public system and a protagonist who steps in to shut it down. To make it resonate more with your target audience (and keep that tension high), lean into the **friction**. Briefly mention the "resistance" or the "mess" you found. Make the reader feel the weight of that £1.8M.
+
+**Score: 7.4/10**
+<!-- /CHAPTER:09-stopping-a-1-8m-change-overspend -->
