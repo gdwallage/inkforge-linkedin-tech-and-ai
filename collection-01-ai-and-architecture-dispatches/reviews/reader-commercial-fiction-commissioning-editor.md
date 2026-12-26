@@ -15,19 +15,21 @@ chapter_scores:
   04-inside-the-late-2026-ai-security-crisis: 8.2
   05-air-gapped-custody-for-regulated-ai: 8.4
   06-vibe-coding-vs-intentional-architecture: 7.8
+  07-normalising-the-spikes-autism-and-architecture: 8.2
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
 - 05-air-gapped-custody-for-regulated-ai
 - 06-vibe-coding-vs-intentional-architecture
-updated_at: '2026-12-26T05:37:56.363109+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/06-vibe-coding-vs-intentional-architecture.md
+- 07-normalising-the-spikes-autism-and-architecture
+updated_at: '2026-12-26T05:43:46.685710+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/07-normalising-the-spikes-autism-and-architecture.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.2 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **8.2 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -211,3 +213,35 @@ The "Vibe Coding" concept is a fantastic narrative hook. You have a clear "villa
 
 **Score: 7.8/10**
 <!-- /CHAPTER:06-vibe-coding-vs-intentional-architecture -->
+
+<!-- CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
+### Normalising the Spikes: Autism, Systems Thinking, and Managing the Architect's Battery (`07-normalising-the-spikes-autism-and-architecture`)
+*Score:* **8.2/10** · *Updated:* 2026-12-26 05:43 UTC
+
+As a **Commercial Fiction Commissioning Editor**, I’m looking for narrative "teeth"—the moments where the reader stops skimming and starts *feeling*. While this is a professional piece rather than a novel, I am evaluating it through the lens of **narrative arc, voice consistency, and "The Hook."**
+
+Here is my assessment:
+
+### 1. What hooked you
+The opening line is excellent: *"a smooth, even circle of competencies with no sharp edges."* As an editor, I love high-contrast imagery. It immediately establishes a conflict between the "ideal" (the circle) and the "reality" (the spikes). It creates a visual shorthand that makes the rest of the piece easy to digest. The pivot to the children’s diagnoses also provides a strong emotional anchor—it moves the piece from an abstract theory to a lived, parental reality.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The **"The Takeaway"** section feels the most "AI-adjacent" or, more accurately, "LinkedIn-Standard." 
+*   **The Issue:** The transition from the deeply personal "mental catalogue of facial expressions" (which is a brilliant, high-signal detail) to the "How does your organisation..." call to action is quite abrupt. 
+*   **The Fix:** The "Takeaway" feels like a summary of a summary. It loses the "spiky" energy of the middle section. To keep the tension, the takeaway should feel like a continuation of your personal epiphany, not a corporate brochure's conclusion.
+
+### 3. Character & UK Voice Authenticity
+The voice is very "Professional British"—it’s polished and authoritative. However, to lean into the **West Midlands** professional identity, you could allow for a slightly more direct, "no-nonsense" cadence. 
+*   **Current state:** Very "Standard Corporate UK."
+*   **Adjustment:** You can maintain the professionalism while injecting a bit more of the "practitioner's grit." For example, instead of "I consider my ASD integral," you might use something slightly more grounded like, "I’ve come to see my ASD as the engine room of my career..." It feels less like a statement and more like a conviction.
+
+### 4. Specific line/scene suggestions
+*   **The Date Continuity:** You wrote *"In September 2026, I received a formal diagnosis."* Unless you are writing a sci-fi piece set in the future, this is a glaring continuity error (we are currently in 2024). If this was a typo for 2023/2024, it's a "stop-reading" moment for a reader.
+*   **The "Mental Catalogue" (Keep this!):** This is your strongest narrative beat. It’s a "show, don't tell" moment. I would expand on this by just one sentence. *What was the hardest expression to "learn"?* That tiny bit of friction would make the character (you) feel even more real.
+*   **The "Valleys" Section:** Instead of "social battery drains," consider a more evocative "Architect" metaphor. *“My social battery doesn't just drain; it hits a hard architectural ceiling in chaotic environments.”*
+
+### Summary of Friction
+The piece moves beautifully from **Conflict (The Circle)** $\rightarrow$ **Origin (The Children/Diagnosis)** $\rightarrow$ **Analysis (Spikes/Valleys)**. The only friction is the "landing." The conclusion feels like it belongs to a different, more generic post. If you make the conclusion as "spiky" as the middle, the piece will land with much more force.
+
+**Score: 8.2/10**
+<!-- /CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
