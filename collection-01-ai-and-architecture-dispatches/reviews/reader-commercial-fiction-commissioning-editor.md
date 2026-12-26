@@ -8,7 +8,7 @@ title: Commercial Fiction Commissioning Editor — AI, Architecture & Spiky Prof
   — LinkedIn Collection 01
 book_id: collection-01-ai-and-architecture-dispatches
 status: open
-score: 8.2
+score: 8.3
 chapter_scores:
   02-enterprise-frameworks-without-the-fog: 8.4
   03-why-the-t-shaped-leader-wins-ai: 8.4
@@ -16,6 +16,7 @@ chapter_scores:
   05-air-gapped-custody-for-regulated-ai: 8.4
   06-vibe-coding-vs-intentional-architecture: 7.8
   07-normalising-the-spikes-autism-and-architecture: 8.2
+  08-the-human-exception-handler: 8.7
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
@@ -23,13 +24,14 @@ chapters_reviewed:
 - 05-air-gapped-custody-for-regulated-ai
 - 06-vibe-coding-vs-intentional-architecture
 - 07-normalising-the-spikes-autism-and-architecture
-updated_at: '2026-12-26T05:43:46.685710+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/07-normalising-the-spikes-autism-and-architecture.md
+- 08-the-human-exception-handler
+updated_at: '2026-12-26T05:49:19.440739+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/08-the-human-exception-handler.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.2 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **8.3 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -245,3 +247,37 @@ The piece moves beautifully from **Conflict (The Circle)** $\rightarrow$ **Origi
 
 **Score: 8.2/10**
 <!-- /CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
+
+<!-- CHAPTER:08-the-human-exception-handler -->
+### The Human Exception Handler: Navigating Systemic Inflexibility in a Neuro-Diverse World (`08-the-human-exception-handler`)
+*Score:* **8.7/10** · *Updated:* 2026-12-26 05:49 UTC
+
+As a Commercial Fiction Commissioning Editor, I look for "The Hook"—the moment a reader decides to keep turning the page. In a professional context like LinkedIn, the "page" is the scroll. You want to stop the thumb.
+
+Here is my assessment of your piece, treated as a narrative of professional experience.
+
+### 1. What hooked you
+The central metaphor: **"The Human Exception Handler."** 
+This is a "sticky" concept. It perfectly bridges your professional authority (Enterprise Architecture) with your personal narrative (Neurodiversity). It takes a dry, technical concept and turns it into a poignant, relatable human condition. The transition from "software logic" to "human reality" in the third paragraph is where the emotional stakes are established.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The transition into the **bulleted list** feels like a shift from "Story" to "Instruction Manual." 
+While the advice is excellent, the "AI-feel" creeps in here because the prose becomes perfectly optimized and "clean" just as the reader is beginning to feel the weight of your personal experience. The tension of the "Human Exception Handler" (the struggle of masking/absorbing) is momentarily lost to the "Productivity Hack" format. It feels like the "Human" part of the title is being traded for "LinkedIn Best Practices" in the final third.
+
+### 3. Character & UK Voice Authenticity
+The voice is "High-Level UK Corporate." It is polished, authoritative, and sophisticated. 
+*   **West Midlands Authenticity:** It is currently very "Neutral British." To lean into a West Midlands professional vibe—which often values a certain directness and "no-nonsense" pragmatism—you might consider slightly more "grounded" verbs. 
+*   **Character Believability:** The "35 years of experience" gives you immediate "Elder Statesman" status. However, the "Human Exception Handler" feels like a heavy burden. To make the character more believable, I’d love one "micro-moment" of the cost—a specific, tiny instance of that "social battery hitting zero."
+
+### 4. Specific line/scene suggestions
+*   **The "Masking" Moment:** You mention "masking until my social battery hit zero." This is a high-impact phrase. I would expand this by just three words to make it more visceral. 
+    *   *Current:* "...masking until my social battery hit zero..."
+    *   *Suggested:* "...masking until the social battery hit zero and the 'system' began to lag." (Tying it back to the tech metaphor).
+*   **The "Bug" Line:** "the organisation treats *the person* as the bug rather than the rigid process." This is your strongest line. It should be highlighted or given its own line for maximum impact.
+*   **The Call to Action:** The question at the end is good, but to maintain the "Human Exception Handler" theme, you could frame it as: *"How are you redesigning your 'system' to stop treating humans like bugs?"*
+
+### Editorial Summary
+You have a brilliant "North Star" concept here. The narrative arc—from the technical ideal to the human reality—is compelling. To elevate it, ensure the "Human" element (the cost of being the exception handler) isn't overshadowed by the "Architecture" element (the bulleted fixes). Keep the reader in the "feeling" of the struggle for one sentence longer before giving them the solution.
+
+**Score: 8.7/10**
+<!-- /CHAPTER:08-the-human-exception-handler -->
