@@ -8,7 +8,7 @@ title: Commercial Fiction Commissioning Editor — AI, Architecture & Spiky Prof
   — LinkedIn Collection 01
 book_id: collection-01-ai-and-architecture-dispatches
 status: open
-score: 8.3
+score: 8.2
 chapter_scores:
   02-enterprise-frameworks-without-the-fog: 8.4
   03-why-the-t-shaped-leader-wins-ai: 8.4
@@ -17,6 +17,7 @@ chapter_scores:
   06-vibe-coding-vs-intentional-architecture: 7.8
   07-normalising-the-spikes-autism-and-architecture: 8.2
   08-the-human-exception-handler: 8.7
+  09-stopping-a-1-8m-change-overspend: 7.2
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
@@ -25,13 +26,14 @@ chapters_reviewed:
 - 06-vibe-coding-vs-intentional-architecture
 - 07-normalising-the-spikes-autism-and-architecture
 - 08-the-human-exception-handler
-updated_at: '2026-12-26T05:49:19.440739+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/08-the-human-exception-handler.md
+- 09-stopping-a-1-8m-change-overspend
+updated_at: '2026-12-26T05:55:15.608826+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/09-stopping-a-1-8m-change-overspend.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.3 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **8.2 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -281,3 +283,34 @@ You have a brilliant "North Star" concept here. The narrative arc—from the tec
 
 **Score: 8.7/10**
 <!-- /CHAPTER:08-the-human-exception-handler -->
+
+<!-- CHAPTER:09-stopping-a-1-8m-change-overspend -->
+### Stopping a £1.8M Change Overspend: What Acting as Chief Change Officer Taught Me About Governance (`09-stopping-a-1-8m-change-overspend`)
+*Score:* **7.2/10** · *Updated:* 2026-12-26 05:55 UTC
+
+As a Commissioning Editor, I’m looking for "The Story" behind the "The Solution." You’ve provided a very competent professional summary, but for it to land as a compelling narrative (even in a LinkedIn context), we need to move from *reporting* a success to *re-enacting* a moment of high-stakes friction.
+
+Here is my assessment:
+
+### 1. What hooked you
+The **"Ivory Tower"** trope is a classic opening—it immediately establishes a "villain" (the disconnected architect) and a "hero" (the pragmatic leader). The specific figure of **£1.8M** provides immediate stakes. In commercial fiction, we call this the "Inciting Incident." It’s a "messy" number that demands a resolution.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The tension evaporates the moment you hit the bullet points. This is where the "AI-feel" creeps in. 
+*   **The "Summary" Trap:** You’ve moved from a high-stakes narrative (walking into a £1.8M disaster) straight into a "How-To" guide. It feels like a transition from a movie scene to a PowerPoint slide.
+*   **Lack of Friction:** Who fought you? To make this a "story," I need to see the pushback. Did a senior stakeholder get defensive? Did a contractor threaten to walk? The current version assumes the "blunt commercial disciplines" were accepted instantly, which rarely happens in the real world.
+
+### 3. Character & UK Voice Authenticity
+*   **The Voice:** Currently, the voice is "Standard Corporate British." It is perfectly polished, but it lacks the specific "West Midlands" grit. A Midlands professional often carries a more direct, "no-nonsense" pragmatic edge—less "polished executive" and more "get-it-done-on-the-shop-floor" authority. 
+*   **Character Believability:** You come across as highly competent, but slightly distant. To make the reader *trust* your leadership, we need a hint of the "Acting" role's pressure. You were "stepping in"—there is an inherent vulnerability in being the "new guy" tasked with cutting costs. Lean into that.
+
+### 4. Specific line/scene suggestions
+*   **Inject "The Mess":** Instead of "walked straight into a change budget overspend," try something more visceral. *“I sat down with the ledger and realized the £1.8M overspend wasn't a mistake; it was a deliberate choice made by people who had stopped looking at the numbers.”*
+*   **The "West Midlands" Pivot:** To ground the voice, use slightly more direct, punchy phrasing. Instead of "Architecture that ignores budgets is just expensive diagramming" (which is a great line, but very "LinkedIn-slick"), try: *"Architecture without a budget isn't a strategy; it's just a very expensive hobby."*
+*   **Show the Conflict:** Add one sentence before the bullets about the hardest conversation you had to have. *“The hardest part wasn't the math; it was looking a long-term contractor in the eye and explaining why their 'open-ended' engagement was ending today.”*
+
+### Summary for the Author
+You have the "What" and the "How" perfectly mapped out. To make this a "must-read" piece of narrative non-fiction, you need to briefly show me the "Who" and the "Ouch." Give me one second of the heat you felt when you had to make those "blunt" calls.
+
+**Score: 7.2/10**
+<!-- /CHAPTER:09-stopping-a-1-8m-change-overspend -->
