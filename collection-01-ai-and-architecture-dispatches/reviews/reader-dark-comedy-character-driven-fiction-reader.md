@@ -8,22 +8,24 @@ title: Dark Comedy & Character-Driven Fiction Reader — AI, Architecture & Spik
   — LinkedIn Collection 01
 book_id: collection-01-ai-and-architecture-dispatches
 status: open
-score: 7.7
+score: 7.8
 chapter_scores:
   02-enterprise-frameworks-without-the-fog: 7.5
   03-why-the-t-shaped-leader-wins-ai: 7.8
   04-inside-the-late-2026-ai-security-crisis: 7.8
+  05-air-gapped-custody-for-regulated-ai: 8.2
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
-updated_at: '2026-12-26T05:23:12.665790+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/04-inside-the-late-2026-ai-security-crisis.md
+- 05-air-gapped-custody-for-regulated-ai
+updated_at: '2026-12-26T05:29:13.145349+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/05-air-gapped-custody-for-regulated-ai.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **7.7 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -128,3 +130,37 @@ The piece is intellectually sharp, but for a "character-driven" piece, it needs 
 
 **Score: 7.8/10**
 <!-- /CHAPTER:04-inside-the-late-2026-ai-security-crisis -->
+
+<!-- CHAPTER:05-air-gapped-custody-for-regulated-ai -->
+### Why Regulated Banks Won't Open Their Networks to AI Vendors—And How Air-Gapped Custody Solves It (`05-air-gapped-custody-for-regulated-ai`)
+*Score:* **8.2/10** · *Updated:* 2026-12-26 05:29 UTC
+
+As a reader who usually looks for the "blood and guts" of a character's internal struggle and the dry, cynical wit of a protagonist who’s seen too much, I’m approaching this piece through the lens of a **"No-Nonsense Professional" protagonist.** 
+
+In this context, the "character" is the narrator (Gary), and the "plot" is the battle against the bureaucratic beast of Tier-1 banking.
+
+### 1. What hooked you
+The opening line is a fantastic "inciting incident." *“Try running a live multi-agent AI demonstration inside a Tier-1 bank and you hit the same wall every single time.”* It immediately establishes a conflict. As a reader, I want to know what the "wall" looks like. You’ve successfully framed the "villain" of the story: the impenetrable, 900-question-long security review. The "95% dies as slideware" line is the "dark comedy" beat—it’s a cynical, sharp truth that resonates with anyone who has ever watched a great idea die in a spreadsheet.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The transition from the "problem" to the "solution" (the Frontier Deployment Engine) feels a bit too "marketing-smooth." In fiction, when a hero finds a magic sword, we want to see the grime on the blade. Here, the jump from "the wall" to "I originated the solution" feels like a pivot into a brochure. 
+
+To keep the tension, I’d like to feel a bit more of the *frustration* of that six-month wait. The "AI-written" feel creeps in when the prose becomes perfectly balanced. It’s very "clean." A human who has actually fought these battles usually has a bit more "scuff" on their prose—a bit more visceral description of the headache that 900-question queue causes.
+
+### 3. Character & UK Voice Authenticity
+You’re aiming for a British LinkedIn Executive voice, but the prompt specifically asked for **West Midlands authenticity.** 
+
+Currently, the voice is "High-Level Corporate British." It’s polished. To inject that West Midlands "straight-talker" energy—which is often characterized by a lack of fluff and a "let's just get it done" attitude—you could lean into slightly more assertive, grounded phrasing. 
+
+The West Midlands "grit" isn't about slang; it's about **economy of language.** It’s about cutting the "corporate fluff" even further. You want to sound like the person in the room who is tired of the nonsense and is offering the only logical way out.
+
+### 4. Specific line/scene suggestions
+*   **The "Wall" description:** Instead of *"The bank will not release real data..."*, try something with more "character" weight: *"The bank treats your data like a state secret and your cloud endpoint like a Trojan horse."* (This adds a bit of the "Dark Comedy" flair—painting the bank as a slightly paranoid character).
+*   **The "Slideware" line:** This is your strongest line. Keep it. It’s the "punchline."
+*   **The Solution:** Instead of *"Mapped cleanly to TOGAF..."* (which is a bit of a "dry" fact), try: *"It’s not just a workaround; it’s a move that actually respects the rules—mapping directly to TOGAF and ISO standards so the security team can finally check their boxes and let us get to work."* This makes the "security team" a character you are trying to help, rather than just a list of regulations.
+
+### 5. Summary of Experience
+The piece is highly effective as a professional "call to action," but from a character-driven perspective, it lacks a bit of the "scars" of the narrator. If you want to stand out, let the reader feel the *exhaustion* of the 900-question queue before you offer the "Frontier Deployment Engine" as the hero of the story.
+
+**Score: 8.2/10**
+<!-- /CHAPTER:05-air-gapped-custody-for-regulated-ai -->
