@@ -16,6 +16,7 @@ chapter_scores:
   05-air-gapped-custody-for-regulated-ai: 8.7
   06-vibe-coding-vs-intentional-architecture: 8.7
   07-normalising-the-spikes-autism-and-architecture: 8.8
+  08-the-human-exception-handler: 8.7
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
@@ -23,13 +24,14 @@ chapters_reviewed:
 - 05-air-gapped-custody-for-regulated-ai
 - 06-vibe-coding-vs-intentional-architecture
 - 07-normalising-the-spikes-autism-and-architecture
-updated_at: '2026-12-26T05:42:39.947569+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/07-normalising-the-spikes-autism-and-architecture.md
+- 08-the-human-exception-handler
+updated_at: '2026-12-26T05:48:12.778725+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/08-the-human-exception-handler.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.2 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **8.2 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -243,3 +245,36 @@ It felt like a "lightbulb" moment. You start with a critique of the status quo, 
 
 **Score: 8.8/10**
 <!-- /CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
+
+<!-- CHAPTER:08-the-human-exception-handler -->
+### The Human Exception Handler: Navigating Systemic Inflexibility in a Neuro-Diverse World (`08-the-human-exception-handler`)
+*Score:* **8.7/10** · *Updated:* 2026-12-26 05:48 UTC
+
+Alright, let's have a look at this. I’m reading this from the perspective of a West Midlands professional—someone who appreciates a bit of straight talk, values "getting the job done," and has a low tolerance for corporate fluff or "woke" buzzwords that don't have a practical application.
+
+Here is my feedback on the piece:
+
+### 1. What hooked you
+The "Human Exception Handler" metaphor is a cracking hook. For an Enterprise Architecture (EA) audience, that hits the bullseye immediately. You aren't just complaining about "feelings"; you’re identifying a systemic architectural failure in how humans are integrated into the "system" of a company. It takes a personal experience and frames it as a technical flaw, which is exactly how a seasoned architect thinks. That "bug vs. rigid process" line is the strongest bit of tension in the piece.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The transition into the three "low-cost architectural fixes" feels a bit like a standard LinkedIn template. While the content is solid, the structure (✅ + bold header + explanation) is very common in AI-generated "thought leadership." It loses a tiny bit of that raw, personal "35 years of experience" grit that you established in the first half. It feels like the "Human" part of the post suddenly switched over to a "Consultant" persona for the bullet points.
+
+### 3. Character & UK Voice Authenticity
+The voice feels very much like a seasoned UK professional—understated but authoritative. Phrases like "absorbing systemic inflexibility quietly" and "masking until my social battery hit zero" feel authentic to the neurodivergent experience in a UK corporate environment. It’s not "over-the-top" emotional; it’s a matter-of-fact description of a lived reality. 
+
+To lean more into that West Midlands/British directness, you could slightly sharpen the "vague meeting agendas" line. Instead of just "vague," maybe "meetings with no clear 'why' or 'how'." It adds that bit of "let's not waste my time" energy that fits the persona.
+
+### 4. Specific line/scene suggestions
+*   **The "Bug" Line:** *"the organisation treats the person as the bug rather than the rigid process."* This is your "mic drop" moment. I’d consider making this its own paragraph or even its own line to let it breathe.
+*   **The List:** To make the "fixes" feel less like a generic list and more like your personal "architectural" advice, you could tweak the first one:
+    *   *Current:* "Written context before meetings..."
+    *   *Suggestion:* "Pre-flight context: Send the decision question and constraints 24 hours ahead. Let the deep thinkers process the logic before the 'vibe' of the meeting starts." (Adding "vibe" contrasts well with your "structured logic" theme).
+*   **The Closing:** The question is good, but you could make it even more "practitioner-focused" to match the EA theme.
+    *   *Suggestion:* "What’s one 'architectural' tweak you’ve made to your team's workflow to stop the 'human' exceptions from crashing the system?"
+
+### Summary
+It’s a high-signal post. It avoids the "I'm struggling" trope and moves straight into "Here is the systemic problem and how we fix it." It respects the reader's intelligence by using their own professional language (EA) to describe a human experience.
+
+**Score: 8.7/10**
+<!-- /CHAPTER:08-the-human-exception-handler -->
