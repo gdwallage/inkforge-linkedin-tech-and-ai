@@ -17,6 +17,7 @@ chapter_scores:
   06-vibe-coding-vs-intentional-architecture: 7.4
   07-normalising-the-spikes-autism-and-architecture: 8.2
   08-the-human-exception-handler: 7.8
+  09-stopping-a-1-8m-change-overspend: 7.4
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
@@ -25,13 +26,14 @@ chapters_reviewed:
 - 06-vibe-coding-vs-intentional-architecture
 - 07-normalising-the-spikes-autism-and-architecture
 - 08-the-human-exception-handler
-updated_at: '2026-12-26T05:45:57.335216+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/08-the-human-exception-handler.md
+- 09-stopping-a-1-8m-change-overspend
+updated_at: '2026-12-26T05:51:33.699297+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/09-stopping-a-1-8m-change-overspend.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **7.8 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -272,3 +274,40 @@ You have a brilliant core concept. The "Human Exception Handler" is a high-value
 
 **Score: 7.8/10**
 <!-- /CHAPTER:08-the-human-exception-handler -->
+
+<!-- CHAPTER:09-stopping-a-1-8m-change-overspend -->
+### Stopping a £1.8M Change Overspend: What Acting as Chief Change Officer Taught Me About Governance (`09-stopping-a-1-8m-change-overspend`)
+*Score:* **7.4/10** · *Updated:* 2026-12-26 05:51 UTC
+
+As a reader who thrives on dark comedy and character-driven grit, I’m looking for the "blood on the floor" in your professional narrative. You’re writing for LinkedIn, but I’m evaluating this as a piece of *storytelling*. 
+
+Here is my candid assessment:
+
+### 1. What hooked you
+The opening line—**"Architects are often accused of living in ivory towers, disconnected from the P&L"**—is a fantastic narrative hook. It establishes a "Hero vs. The System" dynamic immediately. It sets up a clear antagonist (the detached architect) and a clear protagonist (the practical fixer). The mention of the **£1.8M overspend** provides the immediate "inciting incident." That’s a high-stakes number that demands a resolution.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The "Solution" section (the three bullet points) is where the narrative tension evaporates into "Corporate Instruction Manual" territory. 
+
+While these are excellent professional takeaways, from a storytelling perspective, they feel like a "summary" rather than a "journey." The transition from the high-stakes problem (£1.8M leak) to the perfectly polished solution is too clean. It feels like the "middle" of the story was edited out. I want to feel the friction of *how* you convinced someone to stop spending that money. Who was the person in the room saying "No, we need more consultants"? That’s where the drama lives.
+
+### 3. Character & UK Voice Authenticity
+The voice is "Polished British Professional." It’s competent, but it lacks the specific "West Midlands" grit you requested. 
+
+Right now, it sounds like it could be written by a consultant in Canary Wharf or a tech lead in Silicon Valley. To inject that West Midlands "no-nonsense" authenticity, you need a bit more "straight-talking" bite. The phrase **"expensive diagramming"** is your strongest piece of character voice—it’s sharp, slightly cynical, and very "real." Lean into that. 
+
+### 4. Specific line/scene suggestions
+*   **Inject a "Villain" Moment:** Instead of just saying the spend was "driven by sprawling contractor engagements," give us a tiny, anonymized character beat. 
+    *   *Drafting thought:* "I saw a mountain of invoices for 'strategic advisory' that hadn't produced a single line of working code."
+*   **The "West Midlands" Pivot:** Use slightly more grounded, punchy phrasing. Instead of "decoupled from measurable delivery," maybe something like "lost the plot on what they were actually supposed to be building."
+*   **The "Climax":** The line "Architecture that ignores budgets is just expensive diagramming" is your "mic drop." Move it closer to the start of the solution to maintain the momentum of the hook.
+
+**Revised Flow Suggestion:**
+*Keep the hook.* 
+*Briefly describe the "mess" (the £1.8M hole).*
+*Insert one sentence of "The Friction" (The realization that the current way of working was a farce).*
+*Deliver the three disciplines (The "How").*
+*End with the "Expensive Diagramming" punchline.*
+
+**Score: 7.4/10**
+<!-- /CHAPTER:09-stopping-a-1-8m-change-overspend -->
