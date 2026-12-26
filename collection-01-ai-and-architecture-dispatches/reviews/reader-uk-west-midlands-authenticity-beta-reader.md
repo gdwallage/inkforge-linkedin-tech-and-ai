@@ -8,22 +8,24 @@ title: UK West Midlands Authenticity Beta Reader — AI, Architecture & Spiky Pr
   — LinkedIn Collection 01
 book_id: collection-01-ai-and-architecture-dispatches
 status: open
-score: 7.6
+score: 7.8
 chapter_scores:
   02-enterprise-frameworks-without-the-fog: 6.5
   03-why-the-t-shaped-leader-wins-ai: 8.4
   04-inside-the-late-2026-ai-security-crisis: 7.8
+  05-air-gapped-custody-for-regulated-ai: 8.7
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
-updated_at: '2026-12-26T05:25:38.254430+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/04-inside-the-late-2026-ai-security-crisis.md
+- 05-air-gapped-custody-for-regulated-ai
+updated_at: '2026-12-26T05:31:25.633947+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/05-air-gapped-custody-for-regulated-ai.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **7.6 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -129,3 +131,40 @@ The "future-casting" of 2026 works brilliantly to create a sense of urgency. To 
 
 **Score: 7.8/10**
 <!-- /CHAPTER:04-inside-the-late-2026-ai-security-crisis -->
+
+<!-- CHAPTER:05-air-gapped-custody-for-regulated-ai -->
+### Why Regulated Banks Won't Open Their Networks to AI Vendors—And How Air-Gapped Custody Solves It (`05-air-gapped-custody-for-regulated-ai`)
+*Score:* **8.7/10** · *Updated:* 2026-12-26 05:31 UTC
+
+Alright, let's have a look at this. I’m reading this as a West Midlands professional—someone who values a straight answer, hates "fluff," and wants to know if the person talking actually knows their stuff or if they're just selling hot air.
+
+Here is my feedback on the piece.
+
+### 1. What hooked me
+The opening line is a winner. *"Try running a live multi-agent AI demonstration inside a Tier-1 bank and you hit the same wall every single time."* 
+
+That’s a "boots on the ground" hook. It immediately identifies a specific, painful reality that anyone in the industry knows is a nightmare. It doesn't start with "AI is changing the world"; it starts with "This specific thing is a massive headache." That's how you get a busy professional to stop scrolling. The "900+ hardware and software questions" bit also landed well—it's a specific, relatable number that validates the reader's frustration.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The transition into the "Mapped cleanly to TOGAF, ISO/IEC 42001..." paragraph feels a bit like a "feature list" dropped into a narrative. 
+
+While the technical specs are vital for your authority, the phrasing *"it turns security from the department of 'No' into a partner in proving value"* feels a bit like a standard corporate brochure. It’s a bit "polished" compared to the raw, honest frustration of the first two paragraphs. It feels like the moment where the "marketing" brain took over from the "problem-solver" brain.
+
+### 3. Character & UK Voice Authenticity
+You’ve nailed the "British Executive" tone—it’s professional, restrained, and authoritative. However, to lean into that West Midlands "straight-talker" authenticity, you could trim some of the more "flowery" verbs. 
+
+The West Midlands professional style is often about **utility**. You want to sound like the bloke who actually built the thing and is slightly annoyed that everyone else is making it harder than it needs to be. Currently, it’s very high-level. It’s "Executive" perfect, but it could use just a pinch more "Practitioner" grit.
+
+### 4. Specific line/scene suggestions
+*   **The "Slideware" line:** *"So 95% of enterprise AI pre-sales dies as slideware."* This is your strongest line. It’s punchy and evocative. Don't change a word of it.
+*   **The "Wall" description:** Instead of just "hit the same wall," you could make it even more visceral. *"...you hit the same brick wall of red tape every single time."* (Just a thought, but "brick wall" adds a bit of weight).
+*   **The Frameworks:** Instead of a list, try framing it as a "shield." 
+    *   *Current:* "Mapped cleanly to TOGAF, ISO/IEC 42001..."
+    *   *Suggested:* "Because we've mapped this straight to TOGAF and the ISO standards (42001/27001), it gives the CISO the 'paper trail' they need to actually say yes." 
+    *   *Why:* It keeps the focus on the *result* (getting the 'yes') rather than just listing the standards.
+
+### 5. Final Thoughts
+The structure is excellent for LinkedIn—short, punchy, and moves from Problem $\rightarrow$ Agitation $\rightarrow$ Solution $\rightarrow$ Call to Action. It feels like it was written by someone who has actually sat in those meetings and felt the heat of a CISO's "No." Just be careful not to let the "compliance speak" drown out the "problem-solver" voice in the middle.
+
+**Score: 8.7/10**
+<!-- /CHAPTER:05-air-gapped-custody-for-regulated-ai -->
