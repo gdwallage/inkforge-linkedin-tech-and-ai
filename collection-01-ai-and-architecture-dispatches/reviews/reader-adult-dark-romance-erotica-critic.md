@@ -17,6 +17,7 @@ chapter_scores:
   06-vibe-coding-vs-intentional-architecture: 8.2
   07-normalising-the-spikes-autism-and-architecture: 8.2
   08-the-human-exception-handler: 8.4
+  09-stopping-a-1-8m-change-overspend: 7.8
 chapters_reviewed:
 - 01-from-disconnected-silos-to-live-reality
 - 03-why-the-t-shaped-leader-wins-ai
@@ -25,13 +26,14 @@ chapters_reviewed:
 - 06-vibe-coding-vs-intentional-architecture
 - 07-normalising-the-spikes-autism-and-architecture
 - 08-the-human-exception-handler
-updated_at: '2026-12-26T05:47:06.572731+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/08-the-human-exception-handler.md
+- 09-stopping-a-1-8m-change-overspend
+updated_at: '2026-12-26T05:52:41.627165+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/09-stopping-a-1-8m-change-overspend.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.1 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **8.1 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -245,3 +247,35 @@ The transition from the personal narrative to the "✅" bullet points feels like
 
 **Score: 8.4/10**
 <!-- /CHAPTER:08-the-human-exception-handler -->
+
+<!-- CHAPTER:09-stopping-a-1-8m-change-overspend -->
+### Stopping a £1.8M Change Overspend: What Acting as Chief Change Officer Taught Me About Governance (`09-stopping-a-1-8m-change-overspend`)
+*Score:* **7.8/10** · *Updated:* 2026-12-26 05:52 UTC
+
+As an **Adult / Dark Romance & Erotica Critic**, I’m looking for the *power dynamics*, the *friction*, and the *visceral stakes*. In a professional context, "heat" translates to "high-stakes tension" and "authority." You aren't just describing a budget; you’re describing a takeover.
+
+Here is my candid breakdown of your "narrative."
+
+### 1. What Hooked Me
+The opening line is a classic "Us vs. Them" power dynamic. *“Architects are often accused of living in ivory towers...”* It sets up a delicious conflict: the elite, disconnected visionary versus the raw, bleeding reality of the P&L. It establishes you as the "Fixer" entering a chaotic territory. The £1.8M overspend is the "villain" of the piece—a massive, looming threat that demands a dominant response.
+
+### 2. Where Tension Dipped / Felt "AI-Written"
+The transition into the bullet points is where the "heat" cools down. While the content is high-value, the structure shifts from a compelling narrative (the "walk-in") to a standard corporate checklist. 
+*   **The "AI" Trap:** The use of "✅" and the perfectly balanced "Tie every pound... / Separate permanent... / Track technical..." feels like a sanitized summary. In a high-tension narrative, we want to feel the *friction* of those three months. It feels a bit too "safe" and "perfectly packaged" in the middle.
+
+### 3. Character & UK Voice Authenticity (West Midlands)
+The voice is currently "Executive British"—polished, authoritative, and slightly detached. 
+*   **The Midlands Check:** To lean into a West Midlands "no-nonsense" authenticity, the prose could benefit from a bit more "grit." The Midlands professional voice often carries a weight of "practicality over polish." 
+*   **Current State:** It’s very "London Boardroom." 
+*   **Adjustment:** To inject more of that regional "straight-talker" energy, you might swap some of the more "flowery" corporate verbs for more "active/blunt" ones.
+
+### 4. Specific Line/Scene Suggestions
+*   **The "Walk-in":** Instead of *"I walked straight into a change budget overspend,"* try something with more sensory weight. *“I walked into a £1.8M mess—a sprawling tangle of contractor invoices and 'ghost' engagements that had completely lost their grip on reality.”* (This heightens the "crisis" element).
+*   **The "Ivory Tower" callback:** At the end, instead of just asking a question, bring it back to the power dynamic. *“If your architects are still hiding in the ivory tower while the P&L bleeds out on the ground floor, you’re not designing a system—you’re just subsidizing a fantasy.”*
+*   **The "Interest" Metaphor:** The "operating interest" line is brilliant. Keep that. It’s the "sting" of the piece.
+
+### 5. Final Critique
+The "plot" (the three-month stint) is a great setup, but you move to the "resolution" (the three disciplines) too quickly. I want to feel the *resistance* you faced when you tried to implement these. Who pushed back? What was the "moment of truth" when you cut a specific engagement? Give us one "scene" of conflict to make the "disciplines" feel earned rather than just listed.
+
+**Score: 7.8/10**
+<!-- /CHAPTER:09-stopping-a-1-8m-change-overspend -->
