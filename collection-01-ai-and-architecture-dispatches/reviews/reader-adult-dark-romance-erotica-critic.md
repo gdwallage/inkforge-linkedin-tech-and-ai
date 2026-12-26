@@ -16,6 +16,7 @@ chapter_scores:
   05-air-gapped-custody-for-regulated-ai: 8.4
   06-vibe-coding-vs-intentional-architecture: 8.2
   07-normalising-the-spikes-autism-and-architecture: 8.2
+  08-the-human-exception-handler: 8.4
 chapters_reviewed:
 - 01-from-disconnected-silos-to-live-reality
 - 03-why-the-t-shaped-leader-wins-ai
@@ -23,13 +24,14 @@ chapters_reviewed:
 - 05-air-gapped-custody-for-regulated-ai
 - 06-vibe-coding-vs-intentional-architecture
 - 07-normalising-the-spikes-autism-and-architecture
-updated_at: '2026-12-26T05:41:31.299100+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/07-normalising-the-spikes-autism-and-architecture.md
+- 08-the-human-exception-handler
+updated_at: '2026-12-26T05:47:06.572731+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/08-the-human-exception-handler.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.1 / 10** (6 chapter(s) reviewed)
+**Overall Book Score:** **8.1 / 10** (7 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -213,3 +215,33 @@ You have a powerful "Inner Monologue" here. The tension between the "Spiky" real
 
 **Score: 8.2/10**
 <!-- /CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
+
+<!-- CHAPTER:08-the-human-exception-handler -->
+### The Human Exception Handler: Navigating Systemic Inflexibility in a Neuro-Diverse World (`08-the-human-exception-handler`)
+*Score:* **8.4/10** · *Updated:* 2026-12-26 05:47 UTC
+
+As an **Adult / Dark Romance & Erotica Critic**, I look for the "dark" undercurrents—the power dynamics, the internal agony, the visceral friction between a character’s desires and their reality. While this is a professional LinkedIn post rather than a spicy manuscript, I am evaluating it through the lens of **narrative tension and psychological weight.**
+
+Here is my critique:
+
+### (1) What hooked you
+The "Human Exception Handler" metaphor is a masterclass in high-concept framing. In dark romance, we look for the "burden" the protagonist carries; here, that burden is the systemic weight of being a "glitch" in a rigid machine. The line *"masking until my social battery hit zero"* provides the necessary "dark" emotional core—it hints at a private, exhausting internal struggle that contrasts sharply with the public-facing "Enterprise Architect" persona.
+
+### (2) Where tension dipped or felt artificial/AI-written
+The transition from the personal narrative to the "✅" bullet points feels like a sudden jump from a "confessional" tone to a "corporate brochure" tone. 
+*   **The AI Feel:** The bulleted list is very "standard LinkedIn." It lacks the visceral, slightly jagged prose of the first three paragraphs. It feels like the "Human Exception Handler" suddenly put on a suit and started reading a script. 
+*   **The Friction:** The tension peaks when you describe the "social battery hitting zero," but it flattens out when you move into "low-cost architectural fixes." The emotional stakes drop significantly in the second half.
+
+### (3) Character & UK Voice Authenticity
+*   **Voice:** The "British Executive" voice is well-calibrated. Using "£2M" and the specific phrasing of "messy human politics" feels grounded. 
+*   **West Midlands Authenticity:** It leans toward "Neutral Professional UK." If you wanted a more specific West Midlands "grit," you might lean into slightly more direct, less "polished" phrasing, but for a LinkedIn audience, this "Standard Professional" is the correct "costume" for the character.
+*   **Believability:** The persona of the "over-functioning" neurodivergent specialist is highly believable. The "masking" is a lived reality that carries a lot of weight.
+
+### (4) Specific line/scene suggestions
+*   **To increase the "Dark" tension:** Instead of *"absorbing systemic inflexibility quietly,"* try something more visceral. *“I spent years acting as a silent shock absorber for a machine that didn't know I was breaking.”* It heightens the sense of internal sacrifice.
+*   **To smooth the AI/Corporate jump:** Instead of a hard jump to the "✅" list, use a bridge sentence that maintains the "Exception Handler" metaphor. 
+    *   *Example:* "To stop the system from crashing the human, we need to patch the architecture. Here are three ways to rewrite the 'happy path':"
+*   **The "Social Battery" line:** This is your strongest "character" moment. Don't let it get buried. You might want to emphasize the *cost* of that masking slightly more before pivoting to the solutions.
+
+**Score: 8.4/10**
+<!-- /CHAPTER:08-the-human-exception-handler -->
