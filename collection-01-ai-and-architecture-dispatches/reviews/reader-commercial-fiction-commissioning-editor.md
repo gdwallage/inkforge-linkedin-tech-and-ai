@@ -8,24 +8,26 @@ title: Commercial Fiction Commissioning Editor — AI, Architecture & Spiky Prof
   — LinkedIn Collection 01
 book_id: collection-01-ai-and-architecture-dispatches
 status: open
-score: 8.3
+score: 8.2
 chapter_scores:
   02-enterprise-frameworks-without-the-fog: 8.4
   03-why-the-t-shaped-leader-wins-ai: 8.4
   04-inside-the-late-2026-ai-security-crisis: 8.2
   05-air-gapped-custody-for-regulated-ai: 8.4
+  06-vibe-coding-vs-intentional-architecture: 7.8
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
 - 05-air-gapped-custody-for-regulated-ai
-updated_at: '2026-12-26T05:32:31.101971+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/05-air-gapped-custody-for-regulated-ai.md
+- 06-vibe-coding-vs-intentional-architecture
+updated_at: '2026-12-26T05:37:56.363109+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/06-vibe-coding-vs-intentional-architecture.md
 ---
 
 # Reader Review: Commercial Fiction Commissioning Editor
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.3 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **8.2 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -168,3 +170,44 @@ You have a very strong "Problem/Solution" arc. To make it feel less like a "post
 
 **Score: 8.4/10**
 <!-- /CHAPTER:05-air-gapped-custody-for-regulated-ai -->
+
+<!-- CHAPTER:06-vibe-coding-vs-intentional-architecture -->
+### Vibe Coding vs. Intentional Architecture: Why AI Makes Architecture Non-Negotiable (`06-vibe-coding-vs-intentional-architecture`)
+*Score:* **7.8/10** · *Updated:* 2026-12-26 05:37 UTC
+
+As a Commercial Fiction Commissioning Editor, I’m looking for **voice, stakes, and "the itch"**—that thing that makes a reader stop scrolling and start leaning in. While this is a professional dispatch rather than a novel, I am evaluating it as a piece of "Narrative Non-Fiction" or "Thought Leadership" where the *Author* is the protagonist and the *Industry* is the antagonist.
+
+Here is my assessment:
+
+### 1. What hooked you
+The "Pendulum" opening is a classic, effective narrative device. It establishes a sense of historical movement—it suggests that the reader is currently in the middle of a shift they might not have noticed yet. 
+
+The phrase **"vibe coding"** is your "sticky" term. In fiction, we look for a "hook" word that encapsulates a complex emotion or situation. "Vibe coding" does exactly that for the technical landscape. It immediately paints a picture of a protagonist (the developer) acting on impulse rather than intent.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The transition into the bulleted list is where the "narrative" flattens into "information delivery." 
+
+The phrase **"Agile isn't dead—thoughtless delivery without architectural intent is"** feels slightly like an AI-generated "moral of the story" summary. It’s a bit too tidy. In a compelling narrative, you want the reader to reach that conclusion themselves through the weight of your evidence, rather than being handed the "correct" thought at the end. 
+
+The tension between "Speed" and "Debt" is clear, but the "Debt" feels abstract. To heighten the tension, I’d want to see a more "visceral" description of the failure—the "Friday" mention is good, but it needs a bit more "grit."
+
+### 3. Character & UK Voice Authenticity
+You requested a **West Midlands UK** authenticity check. 
+
+Currently, the voice is "Polished Global Executive." It is perfectly correct, but it lacks the specific "texture" of a Midlands professional. It feels like a "Standard British" corporate voice—very safe, very clean.
+
+To inject more of that specific regional "gravitas" (without becoming a caricature), look at your word choices. The Midlands professional often leans into a "no-nonsense, straight-talking" pragmatism. 
+*   **Current:** "accumulate three years of structural debt" (Very academic).
+*   **Midlands Texture:** "pile up three years of structural debt" or "heap up." 
+*   **The "Straight Talk":** Use slightly more "grounded" verbs. The current prose is very "high-altitude." Bringing it down just one inch into the "workshop" of engineering will make the voice feel more authentic to your background.
+
+### 4. Specific line/scene suggestions
+*   **The "Petrol" Metaphor:** *"AI coding tools just poured petrol on that habit."* This is your strongest imagery. I would lean into this. Instead of just saying they "accumulate debt," describe the "fire" of the technical debt.
+*   **The "Boundaries" Line:** *"Code is getting cheaper; boundaries are getting more expensive."* **Keep this.** This is a "Golden Line." It’s the kind of sentence that gets quoted.
+*   **The Closing Question:** It’s a bit standard. To make it more "narrative," try something that forces a personal confession: *"Are we actually building systems, or are we just supervising an AI's hallucinations until the weekend?"*
+
+### Editorial Summary
+The "Vibe Coding" concept is a fantastic narrative hook. You have a clear "villain" (thoughtless delivery) and a clear "hero" (intentional architecture). To move this from "competent professional post" to "must-read dispatch," you need to inject a bit more of the "grit" of the workshop—less "polished summary," more "boots-on-the-ground" observation.
+
+**Score: 7.8/10**
+<!-- /CHAPTER:06-vibe-coding-vs-intentional-architecture -->
