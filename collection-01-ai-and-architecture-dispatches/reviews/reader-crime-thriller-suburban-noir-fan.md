@@ -14,18 +14,20 @@ chapter_scores:
   04-inside-the-late-2026-ai-security-crisis: 7.8
   05-air-gapped-custody-for-regulated-ai: 8.2
   06-vibe-coding-vs-intentional-architecture: 7.8
+  07-normalising-the-spikes-autism-and-architecture: 8.2
 chapters_reviewed:
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
 - 05-air-gapped-custody-for-regulated-ai
 - 06-vibe-coding-vs-intentional-architecture
-updated_at: '2026-12-26T05:33:38.640205+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/06-vibe-coding-vs-intentional-architecture.md
+- 07-normalising-the-spikes-autism-and-architecture
+updated_at: '2026-12-26T05:39:06.767585+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/07-normalising-the-spikes-autism-and-architecture.md
 ---
 
 # Reader Review: Crime Thriller & Suburban Noir Fan
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.1 / 10** (4 chapter(s) reviewed)
+**Overall Book Score:** **8.1 / 10** (5 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -163,3 +165,35 @@ The "villain" of your story (Technical Debt) is well-defined, and the "weapon" (
 
 **Score: 7.8/10**
 <!-- /CHAPTER:06-vibe-coding-vs-intentional-architecture -->
+
+<!-- CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
+### Normalising the Spikes: Autism, Systems Thinking, and Managing the Architect's Battery (`07-normalising-the-spikes-autism-and-architecture`)
+*Score:* **8.2/10** · *Updated:* 2026-12-26 05:39 UTC
+
+As a fan of **Crime Thriller and Suburban Noir**, I’m looking for the "shadows"—the internal friction, the cost of the persona, and the grit beneath the professional veneer. I want to feel the weight of the character's experience, not just the polished summary of it.
+
+Here is my feedback on your draft:
+
+### 1. What hooked me
+The opening metaphor: **"a smooth, even circle of competencies with no sharp edges."** That is a fantastic noir-style hook. It sets up a clear antagonist (the "smooth circle" expectation) and positions the protagonist (the Architect) as someone with "sharp edges." It immediately suggests a conflict between how the world sees you and how you actually function.
+
+### 2. Where tension dipped or felt "AI-written"
+The transition into the **"Takeaway"** section feels like it hit the "LinkedIn Optimization" button too hard. In a noir narrative, we want to linger in the "Valleys." The jump from "my social battery drains" to "How does your organisation design..." feels like a sudden jump from a private confession to a public press release. It loses the intimacy of the "mental catalogue" of facial expressions.
+
+The phrase **"extraordinary capability"** is a bit of a corporate cliché. It’s a "safe" word. To keep the tension, I’d prefer a word that feels more earned by the struggle described in the "Valleys."
+
+### 3. Character & UK Voice Authenticity
+The voice is very "High-Level British Professional." It’s polished and competent. However, to hit that **West Midlands** grounding, it currently feels a bit "London Boardroom." 
+
+In the West Midlands, there is often a slightly more "matter-of-fact" directness—less "fluff" and more "straight talk." The phrase "I consider my ASD integral" is very formal. A more grounded, "no-nonsense" British phrasing might be: *"I’ve come to see my ASD as the engine behind my work..."* or *"I don't see my ASD as a hurdle; it's the very thing that lets me..."*
+
+### 4. Specific line/scene suggestions
+*   **The "Mental Catalogue" (Keep this!):** This is your strongest "Noir" detail. It implies a level of observation that feels like a detective's skill. I would expand on this slightly. Instead of "literally built a mental catalogue," maybe: *"I had to build a mental map of faces—learning to read the micro-shifts in a smile or a squint like a code I had to crack."*
+*   **The "Battery" (Add some grit):** You mention the battery drains in "noisy, chaotic environments." Give me one sensory detail of that chaos. Is it the hum of a server room? The overlapping voices in a corridor? A tiny bit of "suburban noir" atmosphere here would make the "Valleys" feel more real to the reader.
+*   **The "Takeaway" (Refine):** Instead of "sanding down the valleys," perhaps: *"We shouldn't be trying to sand down the edges of a jagged profile until it looks like everyone else's. We need to build systems that let the spikes actually reach their peak."*
+
+### Summary of the "Felt Experience"
+I felt a strong sense of **empathy** during the "Valleys" section, particularly the photography analogy. It made the "Architect" feel like a real person with a specific, lived-in history. The "Spikes" section felt like a proud declaration of identity. The only moment I "drifted" was the final call to action, which felt like a sudden shift in gear from a personal memoir to a corporate brochure.
+
+**Score: 8.2/10**
+<!-- /CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
