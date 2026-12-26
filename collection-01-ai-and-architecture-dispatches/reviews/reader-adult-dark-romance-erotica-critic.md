@@ -8,22 +8,24 @@ title: Adult / Dark Romance & Erotica Critic — AI, Architecture & Spiky Profil
   LinkedIn Collection 01
 book_id: collection-01-ai-and-architecture-dispatches
 status: open
-score: 7.9
+score: 8.0
 chapter_scores:
   01-from-disconnected-silos-to-live-reality: 8.5
   03-why-the-t-shaped-leader-wins-ai: 8.4
   04-inside-the-late-2026-ai-security-crisis: 6.8
+  05-air-gapped-custody-for-regulated-ai: 8.4
 chapters_reviewed:
 - 01-from-disconnected-silos-to-live-reality
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
-updated_at: '2026-12-26T05:24:29.298942+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/04-inside-the-late-2026-ai-security-crisis.md
+- 05-air-gapped-custody-for-regulated-ai
+updated_at: '2026-12-26T05:30:19.458176+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/05-air-gapped-custody-for-regulated-ai.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **7.9 / 10** (3 chapter(s) reviewed)
+**Overall Book Score:** **8.0 / 10** (4 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -115,3 +117,35 @@ If you want a West Midlands "grit" or "straight-talking" flavor, it needs more "
 
 **Score: 6.8/10**
 <!-- /CHAPTER:04-inside-the-late-2026-ai-security-crisis -->
+
+<!-- CHAPTER:05-air-gapped-custody-for-regulated-ai -->
+### Why Regulated Banks Won't Open Their Networks to AI Vendors—And How Air-Gapped Custody Solves It (`05-air-gapped-custody-for-regulated-ai`)
+*Score:* **8.4/10** · *Updated:* 2026-12-26 05:30 UTC
+
+As an **Adult / Dark Romance & Erotica Critic**, I usually look for the "heat"—the visceral tension between two characters, the forbidden desires, and the high-stakes atmosphere. Applying that same lens to this professional "narrative," I’m looking for the **friction**. In this piece, the "villain" is the bureaucratic wall of the Tier-1 bank, and the "hero" is your solution.
+
+Here is my candid breakdown:
+
+### 1. What hooked you
+The opening line is a fantastic "inciting incident." *“You hit the same wall every single time.”* It’s visceral. It immediately establishes a conflict that anyone in the space feels in their bones. You aren't just describing a problem; you're describing a recurring trauma for the pre-sales team. That’s the "dark" reality of the industry—the death of 95% of projects as "slideware." That’s a punchy, high-stakes hook.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The transition into the "Frontier Deployment Engine" feels a bit too "polished" for a first-person narrative. It moves from the "pain" of the wall to the "perfection" of the solution very quickly. 
+
+When you list the regulators (SAMA, CBUAE, QCB, CBB), the prose loses its "human" pulse and starts to feel like a data dump. In a romance, this is where the pacing slows down because the character starts reciting a manual. To keep the tension, you need to weave the "why" of those regulators into the narrative of the "Frontier" rather than just listing them like a grocery list.
+
+### 3. Character & UK Voice Authenticity
+You have a very strong "Executive British" voice—it’s authoritative and restrained. However, for a **West Midlands** authenticity, it’s currently leaning toward "Neutral Corporate." 
+
+To ground it more in your specific region, you might lean into a slightly more "no-nonsense" pragmatic grit. The West Midlands professional often has a "let’s get the job done" directness that cuts through the fluff. The current draft is excellent, but it’s very "London Boardroom." If you want that Midlands edge, ensure the "friction" feels like a personal frustration you’ve lived through, not just a business observation.
+
+### 4. Specific line/scene suggestions
+*   **The "Pain" Point:** Instead of just "900+ hardware and software questions," make it feel more suffocating. 
+    *   *Suggestion:* "And their security review queue—a mountain of 900+ questions that acts as a graveyard for innovation—takes six months before a single line of code is even allowed to breathe."
+*   **The Solution:** Make the "Frontier Deployment Engine" feel like the "key" to the forbidden door. 
+    *   *Suggestion:* Instead of "Mapped cleanly to TOGAF...", try: "We didn't just build a tool; we built a bypass for the 'No.' By mapping it directly to TOGAF and ISO standards, we turned the security team from the gatekeepers into the architects of the demo."
+*   **The Call to Action:** The question at the end is good, but make it more provocative to trigger a "confession" from the reader.
+    *   *Suggestion:* "Be honest: What’s the most soul-crushing security review you’ve ever sat through just to get a 'maybe' on a POC?"
+
+**Score: 8.4/10**
+<!-- /CHAPTER:05-air-gapped-custody-for-regulated-ai -->
