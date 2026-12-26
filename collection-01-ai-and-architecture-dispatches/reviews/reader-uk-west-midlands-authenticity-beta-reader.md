@@ -8,26 +8,28 @@ title: UK West Midlands Authenticity Beta Reader — AI, Architecture & Spiky Pr
   — LinkedIn Collection 01
 book_id: collection-01-ai-and-architecture-dispatches
 status: open
-score: 8.0
+score: 8.2
 chapter_scores:
   02-enterprise-frameworks-without-the-fog: 6.5
   03-why-the-t-shaped-leader-wins-ai: 8.4
   04-inside-the-late-2026-ai-security-crisis: 7.8
   05-air-gapped-custody-for-regulated-ai: 8.7
   06-vibe-coding-vs-intentional-architecture: 8.7
+  07-normalising-the-spikes-autism-and-architecture: 8.8
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
 - 05-air-gapped-custody-for-regulated-ai
 - 06-vibe-coding-vs-intentional-architecture
-updated_at: '2026-12-26T05:36:51.766255+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/06-vibe-coding-vs-intentional-architecture.md
+- 07-normalising-the-spikes-autism-and-architecture
+updated_at: '2026-12-26T05:42:39.947569+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/07-normalising-the-spikes-autism-and-architecture.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.0 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **8.2 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -207,3 +209,37 @@ The piece feels like a "warning from a veteran." It moves quickly, which is perf
 
 **Score: 8.7/10**
 <!-- /CHAPTER:06-vibe-coding-vs-intentional-architecture -->
+
+<!-- CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
+### Normalising the Spikes: Autism, Systems Thinking, and Managing the Architect's Battery (`07-normalising-the-spikes-autism-and-architecture`)
+*Score:* **8.8/10** · *Updated:* 2026-12-26 05:42 UTC
+
+Right, let’s get stuck in. I’m looking at this through the lens of someone who appreciates a straight-talking, no-nonsense approach—typical of the Midlands. We don't have much time for fluff, so let's see if this hits the mark.
+
+### 1. What hooked you
+The opening line is the winner here. *"We are taught for most of our working lives that the ideal leader is 'well-rounded'—a smooth, even circle of competencies with no sharp edges."* 
+
+That’s a proper "stop-the-scroll" moment. It sets up a visual contrast (circle vs. spikes) immediately. It challenges a standard corporate trope right out of the gate, which is exactly what you want for a high-signal LinkedIn post. It feels authoritative but personal.
+
+### 2. Where tension dipped or felt artificial/AI-written
+The transition into the "Spikes" and "Valleys" sections feels a bit like a standard LinkedIn "template." While the content is excellent, the structure (Bold Header -> Bullet/Paragraph) is very common in AI-generated "thought leadership" posts. 
+
+Because the structure is so familiar, there’s a slight risk that a cynical reader might think, *"Oh, here comes the list."* To keep the tension high, you want to make sure the prose within those sections feels as "lived-in" as the intro.
+
+### 3. Character & UK voice authenticity
+The voice is spot on for a British professional. It’s "clean" but not "sterile." 
+
+The standout moment for authenticity is the **"mental catalogue" of facial expressions via photography.** That is a high-signal detail. It moves the piece from "generic neurodiversity talk" to "this is my actual life." It grounds the "Systems Thinking" in a very human, slightly vulnerable reality. It feels like a real person talking, not a marketing department.
+
+**One minor note:** The date "September 2026" stands out. Unless you’re writing this from the future, I’d assume that’s a typo for 2023 or 2024. If it's a typo, it'll break the "trust" of the reader immediately.
+
+### 4. Specific line/scene suggestions
+*   **The Date:** Double-check "September 2026." If it's meant to be the past, fix it. If it's a "future-looking" piece, it needs a bit more context as to why we're looking ahead.
+*   **The Valleys:** You mention the "social battery drains." To make this even more "Midlands" (grounded and real), you could briefly mention a specific environment. Instead of just "noisy, chaotic environments," maybe something like *"the sensory overload of a crowded boardroom or a buzzing open-plan office."* It adds a layer of "I've been in that room" to the text.
+*   **The "Takeaway":** The phrase *"sanding down the valleys"* is a great metaphor. I’d keep that exactly as it is.
+
+### 5. Summary of the "Felt Experience"
+It felt like a "lightbulb" moment. You start with a critique of the status quo, provide the personal "why" (the kids and the diagnosis), and then offer the "how" (the spikes/valleys). It’s a very logical flow—perfect for an Enterprise Architect's audience. It feels like a conversation with a peer who is being honest about their "operating system."
+
+**Score: 8.8/10**
+<!-- /CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
