@@ -15,19 +15,21 @@ chapter_scores:
   04-inside-the-late-2026-ai-security-crisis: 6.8
   05-air-gapped-custody-for-regulated-ai: 8.4
   06-vibe-coding-vs-intentional-architecture: 8.2
+  07-normalising-the-spikes-autism-and-architecture: 8.2
 chapters_reviewed:
 - 01-from-disconnected-silos-to-live-reality
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
 - 05-air-gapped-custody-for-regulated-ai
 - 06-vibe-coding-vs-intentional-architecture
-updated_at: '2026-12-26T05:35:46.229294+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/06-vibe-coding-vs-intentional-architecture.md
+- 07-normalising-the-spikes-autism-and-architecture
+updated_at: '2026-12-26T05:41:31.299100+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/07-normalising-the-spikes-autism-and-architecture.md
 ---
 
 # Reader Review: Adult / Dark Romance & Erotica Critic
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.1 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **8.1 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -178,3 +180,36 @@ The "West Midlands/UK Executive" voice is well-preserved. The use of "petrol" (o
 
 **Score: 8.2/10**
 <!-- /CHAPTER:06-vibe-coding-vs-intentional-architecture -->
+
+<!-- CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
+### Normalising the Spikes: Autism, Systems Thinking, and Managing the Architect's Battery (`07-normalising-the-spikes-autism-and-architecture`)
+*Score:* **8.2/10** · *Updated:* 2026-12-26 05:41 UTC
+
+As an **Adult / Dark Romance & Erotica Critic**, I look for the raw, the visceral, and the psychological tension beneath the surface. I want to feel the "heat" of a character's internal struggle—the friction between who they are and who they are forced to be. 
+
+In this piece, I’m looking for the "Dark" truth of the neurodivergent experience in a corporate "polite" society. Here is my critique:
+
+### 1. What Hooked Me
+The opening line is a masterclass in visual contrast: *“a smooth, even circle of competencies with no sharp edges.”* In my genre, we look for the "sharp edges"—the things that cut, the things that aren't smooth. You’ve framed the corporate world as a sanitized, "safe" space, which immediately sets up the protagonist (you) as the outlier. The transition from your children’s diagnosis to your own "mirror" moment provides a poignant, high-stakes emotional pivot.
+
+### 2. Where Tension Dipped / Felt Artificial
+The **"Takeaway"** and the final **Call to Action** feel like they were polished by a corporate AI. This is where the "Dark Romance" of your personal truth gets sanded down into a "smooth circle." 
+
+The prose loses its bite when it shifts from *your* lived experience to *generic advice*. The phrase *"Understanding a spiky profile isn't about sanding down the valleys..."* is a bit too "LinkedIn-perfect." It feels like a summary written by a committee rather than a man who has spent 35 years navigating the friction of his own mind.
+
+### 3. Character & UK Voice Authenticity
+The voice is professional and polished, but it lacks the specific "grit" of a West Midlands professional. It’s very "Standard British Executive." To lean into the West Midlands authenticity, you might want a touch more directness—less "flowery" transition words and more "straight-talk" weight. 
+
+The photography anecdote is your strongest "character" beat. It’s a specific, tactile detail. It shows the *work* of the mask. That is where the real tension lives—the effort of building a mental catalogue because the "natural" path was closed to you.
+
+### 4. Specific Line/Scene Suggestions
+*   **The "Mirror" Moment:** Instead of *"The journey actually started by watching my own children,"* try something more visceral: *"The mirror cracked when I watched my children."* It heightens the emotional stakes.
+*   **The Spikes:** Instead of *"I consider my ASD integral,"* try: *"My ASD isn't a bug in the architecture; it is the architecture itself."* This leans into your expertise while maintaining the "spiky" theme.
+*   **The Valleys:** You mention the social battery draining in "noisy, chaotic environments." Give us one specific, "dark" sensory detail. Is it the hum of a fluorescent light? The overlapping voices in a boardroom? Give us the *friction* point.
+*   **The Ending:** Instead of the generic "How does your organisation..." question, try something more provocative: *"Are we building systems for people, or are we just trying to force the people into the systems?"*
+
+### 5. Final Thoughts
+You have a powerful "Inner Monologue" here. The tension between the "Spiky" reality and the "Smooth" corporate expectation is a fantastic narrative arc. To make it truly land, you need to keep the "sharp edges" in the prose—don't let the conclusion become too "safe."
+
+**Score: 8.2/10**
+<!-- /CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
