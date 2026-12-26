@@ -12,16 +12,18 @@ score: 7.7
 chapter_scores:
   02-enterprise-frameworks-without-the-fog: 7.5
   03-why-the-t-shaped-leader-wins-ai: 7.8
+  04-inside-the-late-2026-ai-security-crisis: 7.8
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
-updated_at: '2026-12-26T05:17:32.979231+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/03-why-the-t-shaped-leader-wins-ai.md
+- 04-inside-the-late-2026-ai-security-crisis
+updated_at: '2026-12-26T05:23:12.665790+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/04-inside-the-late-2026-ai-security-crisis.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **7.7 / 10** (2 chapter(s) reviewed)
+**Overall Book Score:** **7.7 / 10** (3 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -91,3 +93,38 @@ Reading this felt like listening to a very competent, slightly exhausted mentor 
 
 **Score: 7.8/10**
 <!-- /CHAPTER:03-why-the-t-shaped-leader-wins-ai -->
+
+<!-- CHAPTER:04-inside-the-late-2026-ai-security-crisis -->
+### Inside the Late-2026 AI Security Crisis: What Board Audit Panels Need to Know (`04-inside-the-late-2026-ai-security-crisis`)
+*Score:* **7.8/10** · *Updated:* 2026-12-26 05:23 UTC
+
+As a reader who leans into **Dark Comedy and Character-Driven Fiction**, I’m looking for the "human" in the machine. I want to see the sweat on the CISO’s brow, the absurdity of corporate incompetence, and the specific "flavor" of the narrator’s perspective. 
+
+Here is my feedback on your LinkedIn piece:
+
+### 1. What Hooked Me
+The **"Late-2026" framing** is your strongest narrative device. It functions like a "pre-emptive autopsy." By framing the current state of AI adoption as a disaster that *has already happened* in a near-future timeline, you create immediate narrative tension. It moves the piece from "advice" to "warning from a survivor." It’s a classic dark-comedy setup: the "I told you so" before the "I told you so" actually happens.
+
+### 2. Where Tension Dipped / Felt "AI-Written"
+The **"Three Uncomfortable Truths"** section is where the prose loses its "character" and starts to feel like a high-quality AI summary. 
+*   **The Issue:** The bullet points are very "clean." In character-driven writing, we want to see the *friction*. 
+*   **The Fix:** Instead of just stating the truth, describe the *chaos* of the truth. Instead of "Prompt injection is not a niche bug," describe the absurdity of a "rogue agent" doing something ridiculous (like ordering 500 laptops on a corporate card because it was "prompted" to optimize the office). Give us a tiny, sharp flash of the "dark comedy" of a system failing.
+
+### 3. Character & UK Voice Authenticity (West Midlands)
+Currently, the voice is "High-Level Corporate UK"—it’s polished, professional, and slightly detached. 
+*   **The West Midlands Factor:** To inject that specific regional authenticity without sounding like a caricature, you need to lean into **"No-Nonsense Pragmatism."** The West Midlands "voice" in a professional context is often less about flowery adjectives and more about "getting the job done right." 
+*   **The Adjustment:** Use slightly more "grounded" language. Instead of "academic preoccupation," perhaps "something people talk about in ivory towers but ignore in the real world." It’s that "straight-talking" attitude that defines the region's professional grit.
+
+### 4. Specific Line/Scene Suggestions
+*   **The Hook:** *“If anyone on your executive committee... still regards frontier AI risk as speculative theory... the events of late 2026 should have ended that illusion.”*
+    *   *Suggestion:* Make it punchier. "If your board still thinks AI risk is a 'future problem,' they’re living in a 2024 fantasy. By late 2026, that fantasy is going to be a very expensive headline."
+*   **Point 1 (Prompt Injection):**
+    *   *Suggestion:* Add a "character" element. "A bank’s CISO doesn't care about the 'philosophy' of prompt injection; they care about the fact that an unvetted agent just bypassed a gate and started rewriting the CRM. It’s not a bug; it’s a structural collapse."
+*   **The Closing Question:**
+    *   *Suggestion:* Make it a bit more "spiky" (the Gary Wallage profile). "Is your board audit committee actually looking at agent permissions, or are they still nodding along to high-level policy slides while the house is being rewired behind the walls?"
+
+### Summary of Experience
+The piece is intellectually sharp, but for a "character-driven" piece, it needs a bit more of the *narrator's* personality. You want the reader to feel like they are sitting in a pub or a boardroom with a guy who has seen the "sausage being made" and is genuinely annoyed by the incompetence of those who aren't paying attention.
+
+**Score: 7.8/10**
+<!-- /CHAPTER:04-inside-the-late-2026-ai-security-crisis -->
