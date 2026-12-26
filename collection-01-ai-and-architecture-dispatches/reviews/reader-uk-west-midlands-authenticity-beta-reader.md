@@ -17,6 +17,7 @@ chapter_scores:
   06-vibe-coding-vs-intentional-architecture: 8.7
   07-normalising-the-spikes-autism-and-architecture: 8.8
   08-the-human-exception-handler: 8.7
+  09-stopping-a-1-8m-change-overspend: 7.8
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
@@ -25,13 +26,14 @@ chapters_reviewed:
 - 06-vibe-coding-vs-intentional-architecture
 - 07-normalising-the-spikes-autism-and-architecture
 - 08-the-human-exception-handler
-updated_at: '2026-12-26T05:48:12.778725+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/08-the-human-exception-handler.md
+- 09-stopping-a-1-8m-change-overspend
+updated_at: '2026-12-26T05:53:49.075024+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/09-stopping-a-1-8m-change-overspend.md
 ---
 
 # Reader Review: UK West Midlands Authenticity Beta Reader
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **8.2 / 10** (7 chapter(s) reviewed)
+**Overall Book Score:** **8.2 / 10** (8 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -278,3 +280,42 @@ It’s a high-signal post. It avoids the "I'm struggling" trope and moves straig
 
 **Score: 8.7/10**
 <!-- /CHAPTER:08-the-human-exception-handler -->
+
+<!-- CHAPTER:09-stopping-a-1-8m-change-overspend -->
+### Stopping a £1.8M Change Overspend: What Acting as Chief Change Officer Taught Me About Governance (`09-stopping-a-1-8m-change-overspend`)
+*Score:* **7.8/10** · *Updated:* 2026-12-26 05:53 UTC
+
+Alright, let's have a look at this. I’m looking at this through the lens of someone who’s spent plenty of time in the Midlands—where we value a straight answer, a bit of "common sense" grit, and a healthy suspicion of anyone who talks in circles without getting anything done.
+
+Here’s my take on the piece.
+
+### 1. What hooked me
+The **£1.8M overspend** is the hook. In a world of "synergy" and "transformation," a hard number like that—especially one that’s being "wasted"—grabs the attention of anyone who’s ever had to justify a budget to a board. It moves the piece from "theoretical advice" to "I’ve actually been in the trenches and seen the mess."
+
+### 2. Where tension dipped or felt artificial/AI-written
+The transition into the three bullet points feels a bit like a "LinkedIn Template." It’s very clean—maybe *too* clean. When you say "quietly decoupled from measurable delivery," it sounds like a polished corporate report. In a real-world "fix," there’s usually a bit more friction, a bit more "I had to tell someone 'no' and it was uncomfortable." 
+
+The phrase "Architecture that ignores budgets is just expensive diagramming" is a great line, but the lead-up to it feels slightly like a "professional summary" rather than a lived experience. It lacks the "scuff" of a real person who just spent three months fighting a fire.
+
+### 3. Character & UK Voice Authenticity (West Midlands)
+To be honest, the voice is currently very "Standard Professional British." It’s safe. If you want that West Midlands "no-nonsense" authenticity—the kind of voice that commands respect in a boardroom because it doesn't waste time with fluff—it needs a bit more "teeth."
+
+Right now, it’s "I am a professional who did a thing." 
+A West Midlands "straight-talker" voice is: "I walked into a mess, and I’m telling you exactly how I cleaned it up because the old way was rubbish."
+
+*   **Current:** "...driven by sprawling contractor and consultant engagements that had quietly decoupled..."
+*   **Midlands Grit:** "...driven by contractors and consultants running wild, spinning their wheels while the actual delivery stayed stuck in neutral."
+
+### 4. Specific line/scene suggestions
+*   **The Hook:** Instead of "Architects are often accused of living in ivory towers," try something more direct. 
+    *   *Suggestion:* "There’s a lot of talk about 'Ivory Towers,' but the real danger is an architecture that’s completely blind to the P&L."
+*   **The "Action" section:** You use "blunt commercial disciplines." That's a good phrase. Lean into that. Make the bullet points feel like *orders* you gave, not just "principles" you followed.
+    *   *Instead of:* "Tie every pound of change spend..."
+    *   *Try:* "Stop the 'miscellaneous' bucket. If a pound isn't tied to a named deliverable and a revenue-recovery line, it doesn't get spent."
+*   **The Conclusion:** "Architecture that ignores budgets is just expensive diagramming" is your strongest line. Keep it, but maybe put it right after the £1.8M mention to hammer the point home earlier.
+
+### Summary of the "Felt Experience"
+It reads like a very high-quality, professional LinkedIn post. It’s competent and the logic is sound. However, it feels a bit "sanitized." To make it truly stand out and feel like *Gary* (the man who’s done 35 years of real delivery), you need to inject a bit more of that "I've seen the wheels fall off and I'm the one who put them back on" energy. Less "Consultant Speak," more "Practitioner Grit."
+
+**Score: 7.8/10**
+<!-- /CHAPTER:09-stopping-a-1-8m-change-overspend -->
