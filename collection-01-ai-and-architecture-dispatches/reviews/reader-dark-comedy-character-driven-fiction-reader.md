@@ -8,26 +8,28 @@ title: Dark Comedy & Character-Driven Fiction Reader — AI, Architecture & Spik
   — LinkedIn Collection 01
 book_id: collection-01-ai-and-architecture-dispatches
 status: open
-score: 7.7
+score: 7.8
 chapter_scores:
   02-enterprise-frameworks-without-the-fog: 7.5
   03-why-the-t-shaped-leader-wins-ai: 7.8
   04-inside-the-late-2026-ai-security-crisis: 7.8
   05-air-gapped-custody-for-regulated-ai: 8.2
   06-vibe-coding-vs-intentional-architecture: 7.4
+  07-normalising-the-spikes-autism-and-architecture: 8.2
 chapters_reviewed:
 - 02-enterprise-frameworks-without-the-fog
 - 03-why-the-t-shaped-leader-wins-ai
 - 04-inside-the-late-2026-ai-security-crisis
 - 05-air-gapped-custody-for-regulated-ai
 - 06-vibe-coding-vs-intentional-architecture
-updated_at: '2026-12-26T05:34:44.577660+00:00'
-chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/06-vibe-coding-vs-intentional-architecture.md
+- 07-normalising-the-spikes-autism-and-architecture
+updated_at: '2026-12-26T05:40:15.804520+00:00'
+chapter_path: linkedin-tech-and-ai/collection-01-ai-and-architecture-dispatches/chapters/07-normalising-the-spikes-autism-and-architecture.md
 ---
 
 # Reader Review: Dark Comedy & Character-Driven Fiction Reader
 **Book:** AI, Architecture & Spiky Profiles — LinkedIn Collection 01 (`collection-01-ai-and-architecture-dispatches`)
-**Overall Book Score:** **7.7 / 10** (5 chapter(s) reviewed)
+**Overall Book Score:** **7.8 / 10** (6 chapter(s) reviewed)
 
 ## Chapter Scores & Narrative Critiques
 
@@ -201,3 +203,35 @@ The "Character" of the piece is currently "The Expert." To make it "Character-Dr
 
 **Score: 7.4/10**
 <!-- /CHAPTER:06-vibe-coding-vs-intentional-architecture -->
+
+<!-- CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
+### Normalising the Spikes: Autism, Systems Thinking, and Managing the Architect's Battery (`07-normalising-the-spikes-autism-and-architecture`)
+*Score:* **8.2/10** · *Updated:* 2026-12-26 05:40 UTC
+
+As a reader who thrives on the friction between a character’s internal mess and their external performance—especially with a penchant for the "dark" side of professional life—here is my breakdown of your piece.
+
+### 1. What Hooked Me
+The opening metaphor: **"a smooth, even circle of competencies with no sharp edges."** That is a fantastic visual. As a reader, I immediately want to see what those "sharp edges" actually do. It sets up a "Man vs. System" conflict perfectly. 
+
+The most compelling "character" moment is the **photography catalogue.** The idea of a man literally "studying" faces like a forensic analyst because he doesn't "feel" the cues naturally is peak character-driven fiction. It’s a brilliant, slightly haunting detail that tells me exactly how your brain operates.
+
+### 2. Where Tension Dipped / Felt "AI-Written"
+Because this is a LinkedIn post, the "AI-feel" comes from the **structural perfection.** 
+*   **The "Takeaway" section:** This feels like a "summary" rather than a "story." In fiction, we don't want to be told the moral of the story; we want to feel the weight of the experience that led to the moral. 
+*   **The Transition:** The jump from your children’s diagnoses to your own "Spikes" is very efficient, but it lacks a "moment." I want to feel the *weight* of that realization in September 2026. Was it a relief? A mourning of lost time? A "eureka" moment in a cold room?
+
+### 3. Character & UK Voice Authenticity
+*   **The Voice:** You have a very polished, "High-Level Professional" British voice. It’s articulate and authoritative. 
+*   **The West Midlands Factor:** Currently, the voice is "Neutral Corporate UK." To lean into a West Midlands authenticity (depending on how "raw" you want to go), you might look for slightly more "grounded" phrasing. However, for a LinkedIn executive profile, "Neutral Corporate" is often the intended mask. 
+*   **Believability:** The "Architect's Battery" is a highly believable concept for someone in your position. It feels lived-in.
+
+### 4. Specific Line/Scene Suggestions
+*   **Inject a "Micro-Failure":** To heighten the "Dark Comedy" or "Character" aspect, briefly mention a specific, slightly embarrassing "Valley" moment. *Example:* "I once spent forty minutes analyzing a client's 'polite' frown while completely missing the fact that I was supposed to be nodding along."
+*   **Show the "Spike" in action:** Instead of saying you can "see the structural solution," give us a three-word snapshot of a time you did. *Example:* "I saw the governance collapse before the first slide was even finished."
+*   **Refining the "Takeaway":** Instead of "Understanding a spiky profile isn't about sanding down the valleys," try something punchier: *"We don't need to sand down the edges; we need to stop pretending the circle is the only shape that works."*
+
+### Summary for the Author
+You have a very strong "Internal Logic" here. You’ve successfully framed a neurodivergent experience through the lens of a technical profession (Enterprise Architecture), which is a unique and compelling niche. To move this from a "good post" to a "compelling narrative," lean harder into the *friction*—the specific, slightly absurd moments where your "spikes" and "valleys" collided in a boardroom.
+
+**Score: 8.2/10**
+<!-- /CHAPTER:07-normalising-the-spikes-autism-and-architecture -->
